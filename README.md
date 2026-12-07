@@ -22,7 +22,7 @@ The project uses the **BDRoad-Sense** dataset.
 
 Dataset reference:
 
-[BDRoad-Sense Research Article](https://pmc.ncbi.nlm.nih.gov/articles/PMC13247582/?utm_source=chatgpt.com#sec0009)
+[BDRoad-Sense Research Article](https://pmc.ncbi.nlm.nih.gov/articles/PMC13247582/#sec0009)
 
 ### Dataset Statistics
 
